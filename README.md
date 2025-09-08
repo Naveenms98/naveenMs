@@ -7,5 +7,5 @@
 - Azure Functions, APIs, SQL, .NET
 
 ## 🔹 Contact
-📧 naveen@example.com  
+📧 naveensreenivas014@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/your-profile)
